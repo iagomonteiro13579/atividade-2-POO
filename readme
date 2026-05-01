@@ -1,0 +1,3 @@
+comando para rodar a atividade.
+javac atv02/*.java
+java atv02.Atv02
