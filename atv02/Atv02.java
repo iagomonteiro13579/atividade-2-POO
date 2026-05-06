@@ -34,6 +34,9 @@ public class Atv02 {
                 System.out.print("Serie/Ano: ");
                 String serie = sc.nextLine();
 
+                System.out.print("IRA: ");
+                String ira = sc.nextLine();
+
                 System.out.println("Tipo de aluno: 1-Regular | 2-Bolsista | 3-Integral");
                 int tipo = sc.nextInt();
                 sc.nextLine();
@@ -42,13 +45,13 @@ public class Atv02 {
 
                 switch (tipo) {
                     case 2:
-                        aluno = new AlunoBolsista(matricula, nome, email, serie);
+                        aluno = new AlunoBolsista(matricula, nome, email, serie,ira);
                         break;
                     case 3:
-                        aluno = new AlunoIntegral(matricula, nome, email, serie);
+                        aluno = new AlunoIntegral(matricula, nome, email, serie,ira);
                         break;
                     default:
-                        aluno = new AlunoRegular(matricula, nome, email, serie);
+                        aluno = new AlunoRegular(matricula, nome, email, serie,ira);
                 }
 
                 alunos.add(aluno);
@@ -78,6 +81,7 @@ public class Atv02 {
             System.out.println("Matricula: " + a.getMatricula());
             System.out.println("Email: " + a.getEmail());
             System.out.println("Ano: " + a.getSerie());
+            System.out.println("ira: " + a.getIra());
             System.out.println("Mensalidade: R$ " + a.calcularMensalidade());
             System.out.println("--------------------------");
         }

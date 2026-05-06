@@ -1,8 +1,8 @@
 package atv02;
 
 class AlunoRegular extends Aluno {
-    public AlunoRegular(String m, String n, String e, String s) {
-        super(m, n, e, s);
+    public AlunoRegular(String m, String n, String e, String s, String i) {
+        super(m, n, e, s, i);
     }
 
     @Override
@@ -12,8 +12,8 @@ class AlunoRegular extends Aluno {
 }
 
 class AlunoBolsista extends Aluno {
-    public AlunoBolsista(String m, String n, String e, String s) {
-        super(m, n, e, s);
+    public AlunoBolsista(String m, String n, String e, String s, String i) {
+        super(m, n, e, s, i);
     }
 
     @Override
@@ -23,8 +23,8 @@ class AlunoBolsista extends Aluno {
 }
 
 class AlunoIntegral extends Aluno {
-    public AlunoIntegral(String m, String n, String e, String s) {
-        super(m, n, e, s);
+    public AlunoIntegral(String m, String n, String e, String s, String i) {
+        super(m, n, e, s, i);
     }
 
     @Override
